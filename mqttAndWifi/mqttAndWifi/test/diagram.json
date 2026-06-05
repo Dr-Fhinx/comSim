@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Gemini",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht", "top": -50, "left": 150, "attrs": {} },
+    { "type": "wokwi-ssd1306", "id": "oled", "top": 200, "left": 150, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:3V3", "dht:VCC", "red", [ "v0" ] ],
+    [ "esp:GND.1", "dht:GND", "black", [ "v0" ] ],
+    [ "esp:D15", "dht:SDA", "green", [ "v0" ] ],
+    
+    [ "esp:3V3", "oled:3V3", "red", [ "v0" ] ],
+    [ "esp:GND.2", "oled:GND", "black", [ "v0" ] ],
+    [ "esp:D21", "oled:SDA", "blue", [ "v0" ] ],
+    [ "esp:D22", "oled:SCL", "yellow", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "Uri Shaked",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": -100, "attrs": {} },
+    { "type": "wokwi-ili9341", "id": "lcd2", "top": -300, "left": 150, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:D2", "lcd2:D/C", "green", [ "h-10", "v100", "h120" ] ],
+    [ "esp:D4", "lcd2:CS", "purple", [ "h-15", "v90", "h140" ] ],
+    [ "esp:D18", "lcd2:SCK", "violet", [ "h20", "v40", "h50" ] ],
+    [ "esp:D23", "lcd2:MOSI", "gold", [ "h30", "v20", "h30" ] ],
+    [ "esp:D19", "lcd2:MISO", "blue", [ "h40", "v10", "h10" ] ],
+    [ "esp:GND.1", "lcd2:GND", "black", [ "v20", "h80" ] ],
+    [ "esp:3V3", "lcd2:VCC", "red", [ "v30", "h100" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,13 @@
+[wokwi]
+version = 1
+firmware = '../.pio/build/esp32doit-devkit-v1/firmware.bin'
+elf = '../.pio/build/esp32doit-devkit-v1/firmware.elf'
+
+
+[[library]]
+name    = "Adafruit SSD1306"
+version = "2.5.7"
+
+[[library]]
+name    = "Adafruit GFX Library"
+version = "1.11.5"

@@ -1,0 +1,11 @@
+[wokwi]
+version = 1
+firmware = '../.pio/build/esp32doit-devkit-v1/firmware.bin'
+elf = '../.pio/build/esp32doit-devkit-v1/firmware.elf'
+
+[[library]]
+name = "MD_MAX72XX"
+version = "3.4.1"
+[[library]]
+name = "MD_Parola"
+version = "3.7.3"

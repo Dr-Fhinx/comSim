@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "author": "Ariella Eliassaf",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno1", "top": -9, "left": -0.6, "attrs": {} },
+    {
+      "type": "wokwi-gas-sensor",
+      "id": "gas1",
+      "top": 300.3,
+      "left": -2.6,
+      "attrs": { "threshold": "4.4" }
+    },
+    { 
+      "type": "wokwi-logic-analyzer", 
+      "id": "logic1", 
+      "top": 120, 
+      "left": -220, 
+      "attrs": {} 
+    }
+  ],
+  "connections": [
+
+    [ "gas1:VCC", "uno1:5V", "red", [] ],
+    [ "gas1:GND", "uno1:GND.3", "black", [] ],
+    
+   
+    [ "gas1:DOUT", "uno1:8", "violet", [] ],
+    [ "gas1:AOUT", "uno1:A0", "green", [] ],
+
+
+    [ "logic1:GND", "uno1:GND.2", "black", [] ],
+    [ "logic1:D0", "uno1:8", "yellow", [] ] 
+  ],
+  "dependencies": {}
+}
